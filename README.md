@@ -37,7 +37,6 @@ This setup makes the process faster without fully automating away the review ste
 - Google Gemini / LLM
 - Google Sheets
 - LinkedIn API
-- Local n8n runtime
 
 ## Workflow Design
 
@@ -59,7 +58,7 @@ Flow:
 
 Purpose:
 
-- Check the Google Sheet for approved drafts
+- Check the Google Sheet for `Approved` drafts
 - Publish approved content to LinkedIn
 - Mark the row as `Posted` after publishing
 
@@ -77,19 +76,6 @@ The workflow uses a simple Google Sheet with these columns:
 - `Pending` — draft created, waiting for review
 - `Approved` — ready to publish
 - `Posted` — already published to LinkedIn
-
-## Repository Structure
-
-```text
-.
-├── README.md
-├── workflows/
-│   └── linkedin-ai-auto-poster-sanitized.json
-├── images/
-│   └── workflow-overview.png
-└── docs/
-    └── setup.md
-```
 
 ## Workflow Screenshot
 
